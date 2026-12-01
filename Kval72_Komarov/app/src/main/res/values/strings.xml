@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Kval72_Komarov</string>
+
+    <string name="name_splash">Hello</string>
+
+    <string name="menu_profile">Профиль</string>
+    <string name="menu_media">Медиа</string>
+    <string name="menu_random">Рандомное число</string>
+    <string name="menu_exit">ВЫХОД</string>
+
+    <string name="profile_name">Имя</string>
+    <string name="profile_nik">Ник</string>
+    <string name="profile_bd">Дата рождения</string>
+    <string name="profile_mail">E-mail</string>
+
+    <string name="media_video">Видео</string>
+    <string name="media_audio">Аудио</string>
+    <string name="media_play">Пуск</string>
+    <string name="media_pause">Пауза</string>
+    <string name="media_stop">Стоп</string>
+
+    <string name="random_plus">+</string>
+    <string name="random_minus">-</string>
+    <string name="random_getrandom">Получить рандом</string>
+    <string name="random_setrandom">Это случайное число между %1$d и %2$d</string>
+</resources>
